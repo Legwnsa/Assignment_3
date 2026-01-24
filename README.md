@@ -1,5 +1,4 @@
-Library Management API
-Project Overview
+Library Management APi
 Purpose:
 Library Management API allows managing books, authors, and different types of books (EBook and PrintedBook) through console-based CRUD operations. The project demonstrates object-oriented programming principles, JDBC database operations, and exception handling.
 
@@ -32,7 +31,7 @@ Field: price, author
 Implements type(), fine(), valid()
 
 Interfaces:
-Validatable → valid() ensures proper business rules
+Validatable have valid() ensures proper business rules
 Composition / Aggregation:
 PrintedBook has an Author
 
@@ -97,15 +96,10 @@ service.addBook(invalid); // throws InvalidInputException
 
 Instructions to Compile and Run
 Add PostgreSQL JDBC driver (postgresql-42.7.8.jar) to classpath.
-Compile:
-javac -d out src/**/*.java
-Run:
-java -cp "out;postgresql-42.7.8.jar" Main
+Compile and run.
 
 Screenshots:<img width="788" height="616" alt="image" src="https://github.com/user-attachments/assets/2f8d7ff1-910b-4484-be1d-02d0e60cc5d8" />
 
 
-(Add screenshots showing successful CRUD operations, errors, and database entries)
-
-I learned: Working with JDBC, connections, and SQL queries, Implementing multi-layer architecture: Controller → Service → Repository, Applying OOP: abstraction, inheritance, interfaces, composition,Using polymorphism to handle EBooks and PrintedBooks through the same interface
+I learned: Working with JDBC, connections, and SQL queries, Implementing multi-layer architecture: Controller to Service to Repository, Applying OOP: abstraction, inheritance, interfaces, composition,Using polymorphism to handle EBooks and PrintedBooks through the same interface
 
