@@ -1,4 +1,5 @@
 package model;
+import exception.InvalidInputException;
 import interfaces.Fine;
 import interfaces.Valid;
 
@@ -14,17 +15,19 @@ public class PrintedBook extends BookBase implements Valid, Fine {
         this.author = author;
     }
 
+
     @Override
     public double fine() {
         return 5.5;
     }
 
+    @Override
     public double getPrice() {
         return price;
     }
 
     public void setPrice(double price) {
-        if (price <= 0) throw new IllegalArgumentException("Price must be positive");
+        if (price <= 0) throw new InvalidInputException("Price must be positive");
         this.price = price;
     }
 
@@ -34,7 +37,7 @@ public class PrintedBook extends BookBase implements Valid, Fine {
     }
 
     public void setAuthor(Author author) {
-        if (author == null) throw new IllegalArgumentException("Author cannot be null");
+        if (author == null) throw new InvalidInputException("Author cannot be null");
         this.author = author;
     }
 
