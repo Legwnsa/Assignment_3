@@ -64,5 +64,13 @@ public class Main {
                 System.out.println(b.getName() + " fine: " + service.calculateFine(b.getId()));
             }
         }
+
+        System.out.println("\n___________________\n Книги Ровлинг:");
+        for (BookBase b : service.getBooks()) {
+            if (b instanceof PrintedBook && ((PrintedBook) b).getAuthor().getId() == rowling.getId()) {
+                System.out.println(b.getName());
+            }
+        }
+
     }
 }

@@ -32,6 +32,7 @@ public abstract class BookBase implements Fine {
 
     public String getName() {return name;}
 
+
     public void setName(String a) {
         if (a==null || a.trim().isEmpty()) throw new InvalidInputException("Book name cannot be empty");
         name = a;
